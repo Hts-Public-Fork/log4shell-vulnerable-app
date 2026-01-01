@@ -5,12 +5,6 @@ plugins {
   id "java"
 }
 
-// Enable dependency locking for OSV-scanner compatibility
-dependencyLocking {
-    lockAllConfigurations()
-}
-
-
 sourceCompatibility = "1.8"
 targetCompatibility = "1.8"
 
@@ -19,7 +13,7 @@ repositories {
 }
  
 dependencies {
-  implementation 'org.apache.logging.log4j:log4j-core:2.17.0'
+  implementation 'org.apache.logging.log4j:log4j-core:2.14.1'
   if (project.gradle.startParameter.taskNames.first().contains("shadow")) {
     implementation 'org.apache.tomcat.embed:tomcat-embed-jasper:8.5.75'
   }
